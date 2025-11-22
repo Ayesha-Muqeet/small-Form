@@ -1,0 +1,133 @@
+body{
+    display: flex;
+    justify-content: center;
+    background-color:#0b2d39ff;
+}
+.form-container{
+    border: 1px solid black;
+    background-color: white;
+    height: 480px;
+    width: 500px;
+    margin-top: 40px;
+    /* margin-top: 0px; */
+}
+h1{
+    background-color:#134b5f;
+    font-size: 20px;
+    color: white;
+    text-align: center;
+    margin-top:0px;
+    /* display: inline-block; */
+    
+}
+/* .first-name{ */
+    /* display: flex; */
+    /* border: 1px solid black; */
+    /* height: 100px;   */
+/* } */
+
+
+
+/* .lbl-name, .lbl-text{
+     margin-left: 10px;
+     
+} */
+.name-container{
+    display: flex;
+      /* border: 1px solid black; */
+      justify-content: space-between;
+      /* margin-top: 0; */
+      /* display: inline; */
+}
+/* .last-name{
+    margin-left: 40px;
+} */
+input{
+    width: 150px;
+    height: 30px;
+    border: 1px solid gray;
+    border-top-left-radius: 5%;
+    border-top-right-radius: 5%;
+    border-bottom-right-radius: 5%;
+    border-bottom-left-radius: 5%;
+    
+ }
+/* .lbl-first-name{
+    margin-left: 10px;
+} */
+.first-name, .last-name{
+    margin-left: 10px;
+}
+.last-name{
+    margin-right: 10px;
+}
+.email-address{
+    margin-top: 10px;
+    margin-left:10px ;
+}
+#input-email{
+    width: 475px;
+    
+}
+.city, .country{
+    margin-top: 10px;
+    margin-left:10px ;
+}
+#city-input , #country-input{
+     width: 475px;
+}
+.gender-male-female{
+    border: 1px solid #d3eaf2;
+    /* border-radius: 20%; */
+     /* border-top-left-radius: 25%;
+    border-top-right-radius: 25%;
+    border-bottom-right-radius: 25%;
+    border-bottom-left-radius:25%; */
+    display: flex;
+    width: 200px;
+    height: 30px;
+    background-color:#d3eaf2;
+    /* justify-content: space-between; */
+    /* padding-left: 20px; */
+}
+.gender-container{
+    display: flex;
+    justify-content: center;
+}
+#lbl-gender{
+    margin-left: 10px;
+}
+#btn-1{
+    
+    margin-left: 10px;
+    /* background-color: blue; */
+      background-color: #134b5f;
+}
+#btn-2{
+    margin-left:70px;
+     background-color:lightblue;
+     border: none;
+}
+.btn-class{
+    height: 20px;
+    margin-top: 5px;
+
+}
+h2{
+    font-size: medium;
+    color: white;
+    /* padding-bottom:50px; */
+    /* margin-bottom: 50px; */
+}
+.h2-div{
+    display:flex;
+    justify-content: center;
+    height: 40px;
+    width: 400px;
+    background-color:#134b5f;
+
+}
+.reg-now{
+    display: flex;
+    justify-content: center;
+}
